@@ -6,7 +6,7 @@
 
 One line naming the day the world ends, with a short funny reason — written by a deterministic Node program to `/output/entry.txt` for make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty.
 
-The prediction: **March 14, 2029** — Pi Day. The one day of the year that belongs to mathematicians is the one day the last digit of pi could finally be found, and a universe that runs out of numbers has nothing left to exist on.
+The prediction: **February 29, 2028** — leap day. The one day that only exists every four years is the one day that can plausibly sue for unpaid overtime, and a calendar that pays up by deleting itself takes the world with it.
 
 ## Run it
 
